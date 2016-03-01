@@ -12,9 +12,7 @@
 
 ##Basic Concepts
 - [[Level|entities-Level]]
-- [[Player|entities-Player]]
-- [[Profile|entities-Profile]]
-- [[Button|entity-Button]]
+- [[Cutscene|concept-Cutscene]]
 - [[Screen Transition Scheme|concept-STS]]
 
 ##Classes
