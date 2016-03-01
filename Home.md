@@ -23,3 +23,4 @@
 - [[LevelStorage|class-LevelStorage]]
 - [[Profile|class-Profile]]
 - [[Player|class-Player]]
+- [[Actor|class-Actor]]
