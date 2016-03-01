@@ -4,12 +4,12 @@ This class stores information about player's progress and statistic. At the star
 
 ## Class members
 
-    getInstance();
-    getLastLevel();
-    setLastLevel(int number);
-    setFrags(int number);
-    getFrags();
-    setMoney();
-    getMoney();
+    static Profile * getInstance();
+    int getLastLevel();
+    void setLastLevel(int number);
+    void setFrags(int number);
+    int getFrags();
+    void setMoney();
+    int getMoney();
     ...
    
