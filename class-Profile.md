@@ -4,7 +4,7 @@ This class stores information about player's progress and statistic. At the star
 
 ## Class members
 
-        static Profile* getInstance();
+static Profile* getInstance();
 	int	getLastLevel() const;
 	void setLastLevel(int number);
 	void setMoney(int number);
